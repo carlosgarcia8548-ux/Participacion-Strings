@@ -1,0 +1,32 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+/*
+-Fgets-Capturar
+-strcpy-
+-strcmp
+-strcat
+-strlen
+*/
+int main()
+{
+    char Alumno1[16]="Antonio";
+    char Alumno2[16];
+    char lista[3][16];
+    printf("%s\n", Alumno1);
+    /*
+    printf("Ingresa el nombre del alumno 2\n");
+    scanf("%s", Alumno2);
+    printf("%s\n", Alumno2);
+    fgets(Alumno2, sizeof(Alumno2), stdin);
+    printf("%s", Alumno2);*/
+    for(int i=0; i<3; i++){
+        printf("Ingresa un nombre\n");
+        fgets(lista[i], sizeof(lista[i]), stdin);
+     }
+     for(int i=0; i<3; i++){
+        printf("%s\n", lista[i]);
+     }
+
+    return 0;
+}
